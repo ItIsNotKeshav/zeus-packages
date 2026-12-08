@@ -1,0 +1,32 @@
+Package: zeus
+Architecture: amd64
+Version: 0.46.1
+Priority: optional
+Maintainer: Keshav <ItIsNotKeshav@users.noreply.github.com>
+Installed-Size: 103952
+Depends: libgl1, libegl1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libwayland-cursor0, libwayland-egl1, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, libasound2t64 | libasound2, libpipewire-0.3-0t64 | libpipewire-0.3-0, libgcc-s1, libstdc++6, libc6 (>= 2.39)
+Filename: ./zeus_0.46.1_amd64.deb
+Size: 52375748
+MD5sum: ae705f8751e18b023f779a419bfd603a
+SHA1: 2a647ff5f7b8a904be113a6f09cb3d35a26b983e
+SHA256: 91bc0b06f93530b9004372a937fbd0741c13fb0965beb2322cc32910ff98c4d3
+SHA512: 692c5c7237b2f725a4f59494404cbd5a1b81c690121505c02d54b3fad96cb6507aed23739a7e19f66d7c6cfffce187d3ff2c3ef61a8d9948372bef6eee786226
+Homepage: https://github.com/ItIsNotKeshav/Zeus
+Description: Fast native WhatsApp client
+
+Package: zeus
+Architecture: arm64
+Version: 0.46.1
+Priority: optional
+Maintainer: Keshav <ItIsNotKeshav@users.noreply.github.com>
+Installed-Size: 93802
+Depends: libgl1, libegl1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libwayland-cursor0, libwayland-egl1, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, libasound2t64 | libasound2, libpipewire-0.3-0t64 | libpipewire-0.3-0, libgcc-s1, libstdc++6, libc6 (>= 2.39)
+Filename: ./zeus_0.46.1_arm64.deb
+Size: 51418904
+MD5sum: 063a3bb4af2cabd4ef67bcacf79dbbc2
+SHA1: 25b52d2b2914143c87f9a2e2eb12f6e95ea71ad4
+SHA256: 4df2becb07a0ebbf5c80392d78426e88e5ac8412696a9bbbbd7b029c4f10fed8
+SHA512: 70fe8bfdafa636dcfa4121ef701ddaea0efeedf4320d2783523960c318b21d7ef67a04f666108d2f7d041fe0cf08f2ac9392bbb6168c8619b142cf1f851a4229
+Homepage: https://github.com/ItIsNotKeshav/Zeus
+Description: Fast native WhatsApp client
+

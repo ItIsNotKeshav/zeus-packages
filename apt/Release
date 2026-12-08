@@ -1,0 +1,23 @@
+Architectures: amd64 arm64
+Codename: stable
+Date: Tue, 08 Dec 2026 16:08:50 +0000
+Description: Zeus, a native WhatsApp client
+Label: Zeus
+Origin: Zeus
+Suite: stable
+MD5Sum:
+ 8f4c8336250a4c94f3a4e4ab66002ae9             1743 Packages
+ da9a350c670597bff20819cf43e9fa24              783 Packages.gz
+ cd2908bf7d0df1f28078dc29ece0a600              165 Release
+SHA1:
+ 2e161cbfa3e2b269a1dc12d687d803abcdbaf89f             1743 Packages
+ fc268310c1a5e9698857fc018023b2a14b5efe6c              783 Packages.gz
+ 266e3f56c78368d0571d8f48d5b8af6ed174fba1              165 Release
+SHA256:
+ 621f53731d0fc2e72ec12a0380180a8a00d1bafd9ab82563276294a209913416             1743 Packages
+ bc99dc84a368ed8807b785f0c6ec93e2a14c9fdf170a783218913fecc8ef3b57              783 Packages.gz
+ 781a46895aa9625c7a50b3a99b3830f8e530cebbec3572a5c5126ca2e3a81f9c              165 Release
+SHA512:
+ f6700ae677fdbedb305b7aabd1fc9dff2d89c9bfce062a58de9729fbbe06b289db29f6853086dc4204d2d269eb68a3fde3632153143ab8d785f26770dcc85dfa             1743 Packages
+ 376ecdf24dbdb7bde51ff9b1192cb3326d03635e114dea3369376b2a5310732c910bc67d0e706eb303c0251fb9b59c89298ce013f9e4cc5acda21a453a1c3b1a              783 Packages.gz
+ 28ae1ce77905aa2dd64506e2fa36077ea087a61fd03a5f31f19fc5951f01165ef234c267466231b4d65d624817d53774d5a77d117d7c642e5d478e988668922d              165 Release
