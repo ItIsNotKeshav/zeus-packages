@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Date: Thu, 17 Dec 2026 07:19:12 +0000
+Description: Zeus, a native WhatsApp client
+Label: Zeus
+Origin: Zeus
+Suite: stable
+MD5Sum:
+ 4ed427fc8b41c7958bdaa310b88bc87c             1743 Packages
+ 48b8b1d955544c4216281f4208cea4c0              780 Packages.gz
+ d70981c45646e103eb1d6ce2585055f2              165 Release
+SHA1:
+ e9c2ee664eddb39d129f4dd870a64be2ec1698da             1743 Packages
+ 97da353681916190f338a54c13b328e8f2a03fec              780 Packages.gz
+ 1ff808602d5effe839760f89b50da0d5a254f42e              165 Release
+SHA256:
+ d80fbe40a5bf2e55187f6055d97d9747350e88de11d14c188b01c7df95e456b9             1743 Packages
+ 730138745f10592cecb0ca840bb5c684da51aa5420511ae4624f5f8b7fbe26d2              780 Packages.gz
+ 0f67e6afbffd6ed0f0c933e4b50499f38c5209ace02658aa58af015c726a883c              165 Release
+SHA512:
+ e6476d809fd692b9443d4771e3614af79faf8d8e43be274e1dc0640e751609a2654610517bba26c5fb4c297213bb167c39b87af48823b09886fd51e15eea0587             1743 Packages
+ 2831ae1813de3eabb0555519ea266837066a41e6f6ae0319aa33b73eebb0e1acfefc75c6d222f4988af40040906909e0970db4c3fa8d7fe52689f07a85388ab4              780 Packages.gz
+ a0429e318dd1d3205309bffe55a4fb2180db3012773303c6dd661278ab327cd6d7f33dbc0ba394cd6a7a46bab78f584526002411a0cbc2d5ae19b9cf0f243b81              165 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEER+tW1LdwPtnjCP2052rJfIDstDEFAmsjjPAACgkQ52rJfIDs
+tDEYdBAAuvaiLQu6vOTXIg8CllfxeKXamwCVxowgKWAvvzVx7Lf4k1+vXyo9b4m5
+2pYZuObA/1tuQh4lH/o1d2yFJCT3x2icugJm7t1NRmhfn61k2YUcEZXfp+kd42RU
+W/q0S3oXw8gQnfqKdA3AObFNyu3FIEfoTq5HKwSaHPxnVRxv5tFUHy7Qm3HtFxLx
+xm1FNirAYZRhk4VhRy2Pzy5rnsO/KihiMt1AWqgdQzs3NbiB/or+Gz5nux8/YxJB
+nDs2VUlOkoftBgSy7ZQ+v1S27PCs0cqahjEaei9846ynWSz2entvQUnTum/kEWW1
+1kIdqZIEAd/LgukDyCHQLivFHGK2KujIwDwoqA2obg7puzpzIzywQjUcqyW7w506
+V3iz/BcBV4rxgbFPCsUTtWULmXKchMKAmPL7bhqgDISxh7ZLisCU+p/M/N7Jxv+0
+N8ecZh+56o2x55M7y9AAZxooecsrIwaI2aZDrLV63Dl0mupgeuFvs0JVyNUJO/ya
+uILwA2lI+cL6FV6tU9lPosILQb9Z9pHJw4nFpHRLR4VOqzQbUJDS1KvWJIxn0p01
+sj7ssVVgG4w4TX5iXykHBWMYnDHVuzxXQjcxx+Dxhf6ihIQBPhnMw2ik9497f/uT
+030pkCwsfmbHQfNiENfAOneG0AisRynur9FvcjfkaK9LlVpDS0Y=
+=nVzK
+-----END PGP SIGNATURE-----
